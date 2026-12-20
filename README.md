@@ -1,14 +1,14 @@
 ![Night shift: a hand-drawn illustration of me at my desk](banner.png)
 <h1 align="center">Hi, I'm Antonio 👋</h1>
-<h3 align="center">Site Reliability Engineer at Oracle · Data scientist · I build Android apps for language learners in my spare time</h3>
+<h3 align="center">Data scientist and engineer · I build Android apps for language learners in my spare time</h3>
 
-## 💼 What I do
+## 💼 What I work on
 
-I'm a **Site Reliability Engineer at Oracle** (since May 2024) in Guadalajara, Mexico.
+I'm based in Guadalajara, Mexico.
 
-- 🔁 I design and deploy containerized, reusable data pipelines with **Airflow, Pandas, and FastAPI** to monitor and assess stress-test results across Oracle Database versions, and use the reports to focus testing on regressions and risk areas.
-- 🤖 I build **generative AI workflows and agentic applications** that analyze pain points across the Oracle 19c, 23ai and ADB codelines. They have cut the time to address issues and detect potential bugs by more than 50%.
-- 📈 I keep services healthy with **Kubernetes, Prometheus and Grafana**: managing deployments, updating dependencies and flagging irregularities across clusters.
+- 🔁 Containerized, reusable data pipelines with **Airflow, Pandas and FastAPI**, and the reports that come out of them
+- 🤖 **Generative AI workflows and agentic applications** that dig through large codebases and surface problems early
+- 📈 Keeping services healthy with **Kubernetes, Prometheus and Grafana**
 
 ## 🚀 Side projects
 
@@ -28,7 +28,6 @@ I'm a **Site Reliability Engineer at Oracle** (since May 2024) in Guadalajara, M
 ## 🏅 Certifications and awards
 
 - AWS Certified Cloud Practitioner (2024)
-- Oracle APEX Developer (2024)
 - Google IT Support Professional Certificate (2024)
 - CENEVAL National Prize of Academic Excellence (2022)
 
@@ -82,7 +81,6 @@ Spanish (native) · English (C1–C2) · French (B2) · Italian (B2) · German (
 </p>
 
 - ✉️ **antonio.juanfdez@gmail.com**
-- 📄 [Resume (PDF)](resume.pdf)
 - 👨‍💻 Older data science and ML work: [portfolio](https://github.com/antonio-jf/portfolio)
 - ⚡ Fun fact: I love sports (go Seahawks 🏈) and learning new languages
 
