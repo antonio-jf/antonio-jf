@@ -1,4 +1,4 @@
-![MasterHead](362528.jpg)
+![Night shift: a hand-drawn illustration of me at my desk](banner.png)
 <h1 align="center">Hi, I'm Antonio 👋</h1>
 <h3 align="center">Site Reliability Engineer at Oracle · Data scientist · I build Android apps for language learners in my spare time</h3>
 
