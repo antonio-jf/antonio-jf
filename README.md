@@ -6,7 +6,7 @@
 
 I'm a **Site Reliability Engineer at Oracle** (since May 2024) in Guadalajara, Mexico.
 
-- 🔁 I design and deploy containerized, reusable data pipelines with **Airflow, n8n and FastAPI** to monitor and assess stress-test results across Oracle Database versions, and use the reports to focus testing on regressions and risk areas.
+- 🔁 I design and deploy containerized, reusable data pipelines with **Airflow, Pandas, and FastAPI** to monitor and assess stress-test results across Oracle Database versions, and use the reports to focus testing on regressions and risk areas.
 - 🤖 I build **generative AI workflows and agentic applications** that analyze pain points across the Oracle 19c, 23ai and ADB codelines. They have cut the time to address issues and detect potential bugs by more than 50%.
 - 📈 I keep services healthy with **Kubernetes, Prometheus and Grafana**: managing deployments, updating dependencies and flagging irregularities across clusters.
 
